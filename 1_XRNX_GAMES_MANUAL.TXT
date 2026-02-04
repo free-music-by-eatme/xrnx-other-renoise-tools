@@ -1,7 +1,7 @@
 USER MANUAL 
 Games by EatMe as tool for Renoise 
 
-last updated 2025-10-19 by EatMe 
+last updated 2026-02-04 by EatMe 
 
 -=-
 
@@ -28,6 +28,8 @@ CONTENTS
 6m. Memory
 6n. PumpDream
 6o. Samurai
+6p. The Way To San Jose
+6q. SlidePuzzle
 
 7. Contact info / Web links
 
@@ -359,8 +361,30 @@ Players must move equal squares, or one more or one less, minimum 1, maximum 7, 
 Players must first move over an icon square that the opponent landed on before. 
 Players may move 1 puppet of their color per turn, horizontally, vertically or diagonally. 
 When a player comes on the middle spot, the player gets one more free turn. 
+The middle square and player start positions count as blank icon when moving over these.
 Players may not move their puppets through or over another puppet. 
 The game is won when the opponent has no moves. 
+
+-=-
+
+6p. The Way To San Jose
+
+-=-
+
+Lay road tiles starting from the car and make a way to San Jose. 
+PGUP/PGDOWN chooses a new road tile, as well as clicking on the to-place road tile.
+The amount of San Jose's will increase when you win and the level restarts.
+
+-=-
+
+6q. SlidePuzzle
+
+-=-
+
+Make the shuffled photo intact by sliding parts over the blank blue space.
+Click the slide to move, or use keyboard arrow cursor keys.
+Press 3 to begin a new 3x3 level.
+Press 5 to begin a new 5x5 level (est. 30-45 min.)
 
 -=-
 
